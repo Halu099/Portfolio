@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="id" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morteza Ali | Data Analyst, Risk &amp; Insurance</title>
+  <meta name="description" content="Portfolio Morteza Ali, profesional berbasis data dengan pengalaman analisis transaksi, verifikasi, dan deteksi fraud di industri asuransi. BNSP Associate Data Scientist.">
+  <meta property="og:title" content="Morteza Ali | Data Analyst">
+  <meta property="og:description" content="Analisis transaksi, deteksi fraud, dan pelaporan di industri asuransi. BNSP Associate Data Scientist.">
+  <meta property="og:image" content="assets/img/profile.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Terapkan tema sebelum halaman tampil supaya tidak berkedip
+    (function () {
+      var d = document.documentElement;
+      d.classList.remove('no-js');
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) d.classList.add('dark');
+    })();
+  </script>
+</head>
+<body>
+
+<!-- ============ HEADER / NAVIGASI ============ -->
+<header id="top" class="sticky top-0 z-40 border-b border-line bg-paper/85 backdrop-blur">
+  <nav class="container flex h-16 items-center justify-between">
+    <a href="#hero" class="text-lg font-semibold tracking-tight hover:text-accent transition-colors">Morteza Ali</a>
+    <div class="hidden items-center gap-7 md:flex">
+      <a href="#tentang" class="nav-link">Tentang</a>
+      <a href="#keahlian" class="nav-link">Keahlian</a>
+      <a href="#pengalaman" class="nav-link">Pengalaman</a>
+      <a href="#proyek" class="nav-link">Proyek</a>
+      <a href="#sertifikasi" class="nav-link">Sertifikasi</a>
+      <a href="#kontak" class="nav-link">Kontak</a>
+    </div>
+    <div class="flex items-center gap-2">
+      <button id="themeToggle" class="btn-ghost !p-2" aria-label="Ganti tema terang/gelap">
+        <svg class="icon dark:hidden" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg>
+        <svg class="icon hidden dark:block" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" /></svg>
+      </button>
+      <a href="assets/docs/CV-Morteza-Ali-EN.pdf" download class="btn-primary hidden sm:inline-flex"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></svg>CV</a>
+      <button id="menuBtn" class="btn-ghost !p-2 md:hidden" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></svg>
+      </button>
+    </div>
+  </nav>
+  <div id="mobileMenu" class="hidden border-t border-line md:hidden">
+    <div class="container flex flex-col py-3">
+      <a href="#tentang" class="nav-link py-2">Tentang</a>
+      <a href="#keahlian" class="nav-link py-2">Keahlian</a>
+      <a href="#pengalaman" class="nav-link py-2">Pengalaman</a>
+      <a href="#proyek" class="nav-link py-2">Proyek</a>
+      <a href="#sertifikasi" class="nav-link py-2">Sertifikasi</a>
+      <a href="#kontak" class="nav-link py-2">Kontak</a>
+      <a href="assets/docs/CV-Morteza-Ali-EN.pdf" download class="nav-link py-2 text-accent">Unduh CV</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section id="hero" class="container grid items-center gap-12 py-16 md:grid-cols-[1.35fr_1fr] md:py-24">
+  <div class="reveal">
+    <p class="kicker">Data Analyst · Risk &amp; Insurance</p>
+    <h1 class="mt-4 text-5xl font-semibold tracking-tight md:text-6xl">Morteza Ali</h1>
+    <p class="mt-6 max-w-xl text-lg leading-relaxed text-muted">
+      Profesional berbasis data dengan pengalaman analisis transaksi, verifikasi, dan pelaporan di industri asuransi (AXA, Allianz).
+      Kini fokus ke peran <span class="text-ink">Data Analyst</span> dengan Python, SQL, Excel VBA, dan Tableau, didukung sertifikasi
+      <span class="text-ink">BNSP Associate Data Scientist</span>.
+    </p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="#proyek" class="btn-primary">Lihat proyek <svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg></a>
+      <a href="#kontak" class="btn-ghost"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" /><path d="m21.854 2.147-10.94 10.939" /></svg>Hubungi saya</a>
+    </div>
+    <div class="mt-8 flex items-center gap-5 text-muted">
+      <a href="https://www.linkedin.com/in/ali-morteza" target="_blank" rel="noopener" class="flex items-center gap-1.5 text-sm hover:text-ink"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m11 6 1.5-1.5a5 5 0 018.415 3.51A5 5 0 0119.5 11.5L18 13" /><path d="m13 18-1.5 1.5a5 5 0 01-8.415-3.51A5 5 0 014.5 12.5L6 11" /><path d="m9 15 6-6" /></svg>LinkedIn</a>
+      <a href="https://github.com/Halu099" target="_blank" rel="noopener" class="flex items-center gap-1.5 text-sm hover:text-ink"><svg class="icon" aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
+      <a href="mailto:mortezaali002@gmail.com" class="flex items-center gap-1.5 text-sm hover:text-ink"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></svg>Email</a>
+    </div>
+  </div>
+  <figure class="reveal mx-auto w-full max-w-sm">
+    <div class="panel overflow-hidden p-2">
+      <img src="assets/img/profile.jpg" alt="Foto Morteza Ali" width="600" height="600" class="aspect-square w-full rounded object-cover">
+    </div>
+    <figcaption class="mt-3 flex flex-wrap items-center justify-between gap-2 font-mono text-xs text-muted">
+      <span class="flex items-center gap-1.5"><svg class="icon !h-3.5 !w-3.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg>Tangerang Selatan, Banten</span>
+      <span class="flex items-center gap-1.5 text-accent"><svg class="icon !h-3.5 !w-3.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /><path d="m16 9-5.5 5.5L8 12" /></svg>Open to work</span>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- ============ ANGKA KUNCI ============ -->
+<section aria-label="Angka kunci" class="border-y border-line bg-surface">
+  <div class="container grid grid-cols-2 divide-line md:grid-cols-4 md:divide-x">
+    <div class="reveal px-2 py-8 md:px-6">
+      <p class="font-mono text-3xl font-medium" data-count="2000" data-suffix="+">2.000+</p>
+      <p class="mt-1 text-sm text-muted">transaksi polis dianalisis di Allianz</p>
+    </div>
+    <div class="reveal px-2 py-8 md:px-6">
+      <p class="font-mono text-3xl font-medium">0%</p>
+      <p class="mt-1 text-sm text-muted">error rate dari 1.125 verifikasi per minggu</p>
+    </div>
+    <div class="reveal px-2 py-8 md:px-6">
+      <p class="font-mono text-3xl font-medium" data-count="250">250</p>
+      <p class="mt-1 text-sm text-muted">proposal asuransi kesehatan diproses per bulan</p>
+    </div>
+    <div class="reveal px-2 py-8 md:px-6">
+      <p class="font-mono text-3xl font-medium" data-count="9292">9.292</p>
+      <p class="mt-1 text-sm text-muted">pengikut akun bisnis @jual.social</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TENTANG ============ -->
+<section id="tentang" class="section !border-t-0">
+  <div class="container grid gap-12 md:grid-cols-[1fr_1.4fr]">
+    <div class="reveal">
+      <p class="kicker">01 / Tentang</p>
+      <h2 class="h2">Dari analisis polis ke analisis data.</h2>
+    </div>
+    <div class="reveal space-y-5 text-muted leading-relaxed">
+      <p>
+        Selama lebih dari 4 tahun saya bekerja di sisi operasional asuransi dan fintech: menganalisis transaksi penebusan dan penarikan investasi,
+        mengevaluasi transaksi bernilai IDR 10 juta sampai 500 juta untuk mendeteksi potensi fraud, memverifikasi data nasabah, dan menyusun laporan bulanan.
+      </p>
+      <p>
+        Saya menyelesaikan S1 Manajemen Risiko sambil bekerja penuh waktu, lalu memperdalam data science lewat Data Science Bootcamp Digital Skola
+        dan sertifikasi BNSP Associate Data Scientist. Di luar pekerjaan utama, saya juga mengelola konten video pendek, akun media sosial bisnis, dan live streaming.
+      </p>
+      <dl class="panel mt-8 grid grid-cols-1 divide-y divide-line text-sm sm:grid-cols-2 sm:divide-y-0">
+        <div class="border-line p-4 sm:border-b sm:border-r"><dt class="font-mono text-xs text-muted">Pendidikan</dt><dd class="mt-1 text-ink">S1 Manajemen Risiko, STMA Trisakti</dd></div>
+        <div class="border-line p-4 sm:border-b"><dt class="font-mono text-xs text-muted">Fokus</dt><dd class="mt-1 text-ink">Data Analyst, Risk, Fraud Detection</dd></div>
+        <div class="border-line p-4 sm:border-r"><dt class="font-mono text-xs text-muted">Bahasa</dt><dd class="mt-1 text-ink">Indonesia, Inggris (profesional), Jawa</dd></div>
+        <div class="p-4"><dt class="font-mono text-xs text-muted">Minat</dt><dd class="mt-1 text-ink">Risk Management, Data Science, Credit, Insurance</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KEAHLIAN ============ -->
+<section id="keahlian" class="section">
+  <div class="container">
+    <div class="reveal max-w-2xl">
+      <p class="kicker">02 / Keahlian</p>
+      <h2 class="h2">Tools dan domain yang saya kuasai.</h2>
+    </div>
+    <div class="mt-12 grid gap-px overflow-hidden rounded-md border border-line bg-line md:grid-cols-2">
+      <div class="reveal bg-surface p-6">
+        <div class="flex items-center gap-2 font-medium"><svg class="icon text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M3 3v16a2 2 0 0 0 2 2h16" /><path d="M18 17V9" /><path d="M13 17V5" /><path d="M8 17v-3" /></svg>Data &amp; Analitik</div>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <span class="chip">Python</span><span class="chip">pandas</span><span class="chip">scikit-learn</span><span class="chip">LightGBM</span>
+          <span class="chip">SQL / MySQL</span><span class="chip">R / RStudio</span><span class="chip">Tableau</span><span class="chip">Streamlit</span>
+          <span class="chip">Excel (Advanced)</span><span class="chip">SAP Analytics</span>
+        </div>
+      </div>
+      <div class="reveal bg-surface p-6">
+        <div class="flex items-center gap-2 font-medium"><svg class="icon text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><rect width="8" height="8" x="3" y="3" rx="2" /><path d="M7 11v4a2 2 0 0 0 2 2h4" /><rect width="8" height="8" x="13" y="13" rx="2" /></svg>Otomasi &amp; Sistem</div>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <span class="chip">Excel VBA / Macro</span><span class="chip">Power Automate</span><span class="chip">Microsoft Access</span>
+          <span class="chip">Oracle Fusion Middleware</span><span class="chip">Sistem Underwriting</span><span class="chip">Microsoft Outlook</span>
+        </div>
+      </div>
+      <div class="reveal bg-surface p-6">
+        <div class="flex items-center gap-2 font-medium"><svg class="icon text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg>Asuransi &amp; Risiko</div>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <span class="chip">Fraud Detection</span><span class="chip">Risk Verification</span><span class="chip">Credit Assessment</span>
+          <span class="chip">Policy Administration</span><span class="chip">Transaction Processing</span><span class="chip">Underwriting</span><span class="chip">ISO 31000</span>
+        </div>
+      </div>
+      <div class="reveal bg-surface p-6">
+        <div class="flex items-center gap-2 font-medium"><svg class="icon text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m12.296 3.464 3.02 3.956" /><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z" /><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /><path d="m6.18 5.276 3.1 3.899" /></svg>Konten &amp; Media</div>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <span class="chip">CapCut</span><span class="chip">Adobe Premiere Pro</span><span class="chip">Adobe Photoshop</span>
+          <span class="chip">OBS Studio</span><span class="chip">Manajemen Sosial Media</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PENGALAMAN & PENDIDIKAN ============ -->
+<section id="pengalaman" class="section">
+  <div class="container grid gap-14 lg:grid-cols-[1.6fr_1fr]">
+    <div>
+      <div class="reveal">
+        <p class="kicker">03 / Pengalaman</p>
+        <h2 class="h2">Pengalaman kerja.</h2>
+      </div>
+      <ol class="mt-10 space-y-px overflow-hidden rounded-md border border-line bg-line">
+        <li class="reveal bg-surface p-6">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-semibold">Health Underwriting Admin</h3>
+            <span class="font-mono text-xs text-muted">Nov 2025 - Nov 2026</span>
+          </div>
+          <p class="mt-1 text-sm text-accent">AXA Insurance · Jakarta Selatan</p>
+          <ul class="mt-4 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-muted">
+            <li>Memproses 250 proposal asuransi kesehatan kumpulan per bulan bersama broker dan agen, memastikan dokumen lengkap sebelum review underwriting.</li>
+            <li>Menyusun laporan progres harian dan memantau status pengajuan untuk 15+ broker dan mitra agen.</li>
+            <li>Menerbitkan kuotasi bisnis baru dan perpanjangan polis lewat sistem underwriting secara akurat dan tepat waktu.</li>
+          </ul>
+        </li>
+        <li class="reveal bg-surface p-6">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-semibold">Policy Unit Benefit Analyst</h3>
+            <span class="font-mono text-xs text-muted">Apr 2024 - Okt 2025</span>
+          </div>
+          <p class="mt-1 text-sm text-accent">PT Asuransi Allianz Life Indonesia · Jakarta Selatan</p>
+          <ul class="mt-4 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-muted">
+            <li>Menganalisis 2.000+ transaksi polis (surrender, freelook, penarikan investasi) untuk keputusan pemrosesan manfaat.</li>
+            <li>Mengevaluasi transaksi bernilai IDR 10 juta sampai 500 juta dan menandai 8 kasus fraud untuk review lanjutan.</li>
+            <li>Memverifikasi identitas, tanda tangan, dan perhitungan penalti, lalu menyusun laporan bulanan untuk manajer.</li>
+          </ul>
+        </li>
+        <li class="reveal bg-surface p-6">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-semibold">Policy Unit Benefit Officer</h3>
+            <span class="font-mono text-xs text-muted">Okt 2022 - Apr 2024</span>
+          </div>
+          <p class="mt-1 text-sm text-accent">PT Asuransi Allianz Life Indonesia · Jakarta Selatan</p>
+          <ul class="mt-4 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-muted">
+            <li>Memproses transaksi polis bervolume tinggi untuk produk unit-link dan tradisional sesuai aturan dan pedoman internal.</li>
+            <li>Berkoordinasi dengan tim Bancassurance dan Agency untuk dokumen yang belum lengkap dan kasus komplain.</li>
+            <li class="text-ink"><svg class="icon -mt-0.5 mr-1 inline !h-3.5 !w-3.5 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /><path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /><path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /><path d="M4 22h16" /><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /><path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></svg>Karyawan Terbaik Departemen Policy Service Administration (Jul 2023), atas inisiatif otomasi email dengan Power Automate.</li>
+          </ul>
+        </li>
+        <li class="reveal bg-surface p-6">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-semibold">Verification Admin</h3>
+            <span class="font-mono text-xs text-muted">Jul 2022 - Okt 2022</span>
+          </div>
+          <p class="mt-1 text-sm text-accent">PT Akseleran Keuangan Inklusif Indonesia · Remote</p>
+          <ul class="mt-4 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-muted">
+            <li>Memproses hingga 250 verifikasi pengguna per hari (1.125 per minggu) dengan error rate 0%.</li>
+            <li>Menganalisis laporan keuangan peminjam dan dokumen jaminan untuk mendukung penilaian kredit.</li>
+          </ul>
+        </li>
+        <li class="reveal bg-surface p-6">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="font-semibold">Claim &amp; Subrogation (Magang)</h3>
+            <span class="font-mono text-xs text-muted">Jun 2021 - Jul 2022</span>
+          </div>
+          <p class="mt-1 text-sm text-accent">PT Asuransi Kredit Indonesia (Askrindo) · Jakarta Timur</p>
+          <ul class="mt-4 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-muted">
+            <li>Menganalisis 50 kasus klaim produk KUR dan mengecek silang data peminjam lewat SLIK OJK.</li>
+            <li>Mendukung diskusi klaim proyek asuransi perikanan APPIK senilai IDR 3 miliar bersama PT Jasindo.</li>
+            <li class="text-ink"><svg class="icon -mt-0.5 mr-1 inline !h-3.5 !w-3.5 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /><circle cx="12" cy="8" r="6" /></svg>Penghargaan magang dengan predikat sangat memuaskan.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+
+    <div>
+      <div class="reveal">
+        <p class="kicker">04 / Pendidikan</p>
+        <h2 class="h2">Pendidikan.</h2>
+      </div>
+      <div class="mt-10 space-y-4">
+        <article class="reveal panel p-6">
+          <div class="flex items-center gap-2 text-accent"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg><span class="font-mono text-xs">Des 2022 - Feb 2025</span></div>
+          <h3 class="mt-3 font-semibold">S1 Manajemen Risiko</h3>
+          <p class="text-sm text-muted">Sekolah Tinggi Manajemen Asuransi Trisakti</p>
+          <p class="mt-3 font-mono text-sm">IPK 3,64 / 4,00</p>
+          <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-muted">
+            <li>Kelas karyawan, lulus sambil bekerja penuh waktu.</li>
+            <li>Identifikasi risiko perusahaan asuransi dengan SNI ISO 31000:2018.</li>
+            <li>Perhitungan premi dan cadangan teknis tingkat lanjut.</li>
+          </ul>
+        </article>
+        <article class="reveal panel p-6">
+          <div class="flex items-center gap-2 text-accent"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg><span class="font-mono text-xs">Sep 2019 - Jul 2022</span></div>
+          <h3 class="mt-3 font-semibold">D3 Administrasi Asuransi dan Aktuaria</h3>
+          <p class="text-sm text-muted">Universitas Indonesia</p>
+          <p class="mt-3 font-mono text-sm">IPK 3,46 / 4,00</p>
+          <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-muted">
+            <li>Ketua kelas di beberapa kelas.</li>
+            <li>Mengikuti 5+ seminar literasi asuransi jiwa dan umum.</li>
+          </ul>
+        </article>
+        <article class="reveal panel p-6">
+          <div class="flex items-center gap-2 text-accent"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg><span class="font-mono text-xs">Referensi kerja</span></div>
+          <p class="mt-3 text-sm leading-relaxed text-muted">
+            Surat referensi PT Intrias Mandiri Sejati (30 Okt 2026) menyatakan Morteza bertugas di PT AXA Insurance Indonesia periode
+            3 Nov 2025 sampai 2 Nov 2026 dan <span class="text-ink">menunjukkan cara kerja yang baik serta bertanggung jawab</span>.
+          </p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROYEK ============ -->
+<section id="proyek" class="section">
+  <div class="container">
+    <div class="reveal flex flex-wrap items-end justify-between gap-6">
+      <div class="max-w-2xl">
+        <p class="kicker">05 / Proyek</p>
+        <h2 class="h2">Proyek data dan konten.</h2>
+      </div>
+      <div class="flex flex-wrap gap-2" role="group" aria-label="Filter proyek">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="data">Data Science</button>
+        <button class="filter-btn" data-filter="konten">Konten &amp; Media</button>
+        <button class="filter-btn" data-filter="usaha">Wirausaha</button>
+      </div>
+    </div>
+
+    <div id="projectGrid" class="mt-12 grid gap-6 md:grid-cols-2">
+
+      <!-- Proyek 1 -->
+      <article class="project reveal panel flex flex-col overflow-hidden" data-cat="data">
+        <button class="group relative block aspect-[16/10] overflow-hidden border-b border-line bg-white" data-lightbox="assets/img/laptop-actual-vs-pred.jpg" data-caption="Actual vs Predicted, model Extra Trees">
+          <img src="assets/img/laptop-actual-vs-pred.jpg" alt="Grafik actual vs predicted harga laptop" loading="lazy" class="h-full w-full object-contain p-3 transition-transform duration-500 group-hover:scale-[1.03]">
+          <span class="absolute right-3 top-3 rounded bg-black/60 p-1.5 text-white opacity-0 transition-opacity group-hover:opacity-100"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15 3h6v6" /><path d="m21 3-7 7" /><path d="m3 21 7-7" /><path d="M9 21H3v-6" /></svg></span>
+        </button>
+        <div class="flex flex-1 flex-col p-6">
+          <p class="font-mono text-xs text-accent">Data Science · Final Project Digital Skola DS59</p>
+          <h3 class="mt-2 text-lg font-semibold">Prediksi Harga Laptop</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">
+            Model regresi untuk memprediksi harga laptop dari spesifikasinya (1.303 data, 13 fitur), lalu dideploy sebagai aplikasi web Streamlit.
+            Proyek tim 6 orang, saya bertanggung jawab di <span class="text-ink">deployment Streamlit</span>.
+          </p>
+          <dl class="mt-4 grid grid-cols-3 gap-px overflow-hidden rounded border border-line bg-line text-center">
+            <div class="bg-paper p-2"><dt class="font-mono text-[11px] text-muted">R² test</dt><dd class="font-mono text-sm">0,806</dd></div>
+            <div class="bg-paper p-2"><dt class="font-mono text-[11px] text-muted">Model</dt><dd class="font-mono text-sm">Extra Trees</dd></div>
+            <div class="bg-paper p-2"><dt class="font-mono text-[11px] text-muted">Fitur #1</dt><dd class="font-mono text-sm">RAM</dd></div>
+          </dl>
+          <details class="mt-4 text-sm text-muted">
+            <summary class="cursor-pointer select-none text-ink">Detail proyek</summary>
+            <ul class="mt-2 list-disc space-y-1 pl-5">
+              <li>EDA harga per brand, tipe, CPU, dan sistem operasi, plus deteksi outlier dengan IQR.</li>
+              <li>Feature engineering: total piksel layar, SSD/HDD, hybrid storage, dan lainnya.</li>
+              <li>Perbandingan beberapa model, tuning dengan RandomizedSearchCV, dan evaluasi 5-fold cross validation.</li>
+              <li>Aplikasi Streamlit: pengguna memilih spesifikasi dan langsung mendapat estimasi harga.</li>
+            </ul>
+          </details>
+          <div class="mt-auto flex flex-wrap items-center gap-2 pt-5">
+            <span class="chip">Python</span><span class="chip">scikit-learn</span><span class="chip">Streamlit</span>
+            <a href="https://github.com/Halu099/FinalProject-DS59-Prediksi-Harga-Laptop" target="_blank" rel="noopener" class="ml-auto flex items-center gap-1.5 text-sm text-accent hover:underline"><svg class="icon" aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Repository</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Proyek 2 -->
+      <article class="project reveal panel flex flex-col overflow-hidden" data-cat="data">
+        <button class="group relative block aspect-[16/10] overflow-hidden border-b border-line bg-white" data-lightbox="assets/img/fraud-roc_curves.jpg" data-caption="ROC curve perbandingan model deteksi fraud">
+          <img src="assets/img/fraud-roc_curves.jpg" alt="Grafik ROC curve model deteksi fraud" loading="lazy" class="h-full w-full object-contain p-3 transition-transform duration-500 group-hover:scale-[1.03]">
+          <span class="absolute right-3 top-3 rounded bg-black/60 p-1.5 text-white opacity-0 transition-opacity group-hover:opacity-100"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15 3h6v6" /><path d="m21 3-7 7" /><path d="m3 21 7-7" /><path d="M9 21H3v-6" /></svg></span>
+        </button>
+        <div class="flex flex-1 flex-col p-6">
+          <p class="font-mono text-xs text-accent">Data Science · Uji kompetensi BNSP</p>
+          <h3 class="mt-2 text-lg font-semibold">Deteksi Transaksi Fraud E-Commerce</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">
+            Pipeline klasifikasi end-to-end untuk mendeteksi transaksi fraud dari 23.634 transaksi dengan kelas sangat tidak seimbang (5,2% fraud),
+            lengkap dengan rekomendasi bisnis.
+          </p>
+          <dl class="mt-4 grid grid-cols-3 gap-px overflow-hidden rounded border border-line bg-line text-center">
+            <div class="bg-paper p-2"><dt class="font-mono text-[11px] text-muted">ROC-AUC</dt><dd class="font-mono text-sm">0,785</dd></div>
+            <div class="bg-paper p-2"><dt class="font-mono text-[11px] text-muted">Recall</dt><dd class="font-mono text-sm">0,496</dd></div>
+            <div class="bg-paper p-2"><dt class="font-mono text-[11px] text-muted">Model</dt><dd class="font-mono text-sm">LightGBM</dd></div>
+          </dl>
+          <details class="mt-4 text-sm text-muted">
+            <summary class="cursor-pointer select-none text-ink">Detail proyek</summary>
+            <ul class="mt-2 list-disc space-y-1 pl-5">
+              <li>Data cleaning: winsorize outlier nominal transaksi, imputasi umur pelanggan, nol missing value tersisa.</li>
+              <li>Feature engineering 25 fitur: fitur tanggal, kecocokan alamat kirim dan tagih, agregat perilaku pengguna.</li>
+              <li>Membandingkan Logistic Regression, Random Forest, dan LightGBM dengan penanganan imbalance (class weight).</li>
+              <li>
+                Grafik pendukung:
+                <button class="text-accent hover:underline" data-lightbox="assets/img/fraud-confusion_matrix.jpg" data-caption="Confusion matrix LightGBM">confusion matrix</button>,
+                <button class="text-accent hover:underline" data-lightbox="assets/img/fraud-feature_importance.jpg" data-caption="Top 15 feature importance LightGBM">feature importance</button>.
+              </li>
+            </ul>
+          </details>
+          <div class="mt-auto flex flex-wrap items-center gap-2 pt-5">
+            <span class="chip">Python</span><span class="chip">LightGBM</span><span class="chip">pandas</span>
+            <a href="https://github.com/Halu099/BNSP_DataAnalysis" target="_blank" rel="noopener" class="ml-auto flex items-center gap-1.5 text-sm text-accent hover:underline"><svg class="icon" aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Repository</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Proyek 3 -->
+      <article class="project reveal panel flex flex-col overflow-hidden" data-cat="konten">
+        <div class="grid aspect-[16/10] grid-cols-3 gap-px overflow-hidden border-b border-line bg-line">
+          <button class="group overflow-hidden bg-black" data-lightbox="assets/img/tiktok-eno.jpg" data-caption="Klip reaksi Eno Bening"><img src="assets/img/tiktok-eno.jpg" alt="Klip reaksi Eno Bening" loading="lazy" class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"></button>
+          <button class="group overflow-hidden bg-black" data-lightbox="assets/img/tiktok-ishowspeed.jpg" data-caption="Klip reaksi IShowSpeed"><img src="assets/img/tiktok-ishowspeed.jpg" alt="Klip reaksi IShowSpeed" loading="lazy" class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"></button>
+          <button class="group overflow-hidden bg-black" data-lightbox="assets/img/tiktok-analytics.jpg" data-caption="Analitik video: 20,8rb+ tayangan, 88 jam waktu tonton"><img src="assets/img/tiktok-analytics.jpg" alt="Analitik TikTok" loading="lazy" class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"></button>
+        </div>
+        <div class="flex flex-1 flex-col p-6">
+          <p class="font-mono text-xs text-accent">Konten · TikTok</p>
+          <h3 class="mt-2 text-lg font-semibold">Klipper TikTok @meraclipz</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">
+            Membuat konten video pendek dari reaksi tokoh publik (GTA VI, IShowSpeed, Eno Bening): cutting, transisi, dan optimasi hook di detik awal
+            supaya penonton bertahan.
+          </p>
+          <dl class="mt-4 grid grid-cols-2 gap-px overflow-hidden rounded border border-line bg-line text-center">
+            <div class="bg-paper p-2"><dt class="font-mono text-[11px] text-muted">Tayangan</dt><dd class="font-mono text-sm">20,8rb+</dd></div>
+            <div class="bg-paper p-2"><dt class="font-mono text-[11px] text-muted">Waktu tonton</dt><dd class="font-mono text-sm">88 jam</dd></div>
+          </dl>
+          <div class="mt-auto flex flex-wrap items-center gap-2 pt-5">
+            <span class="chip">CapCut</span><span class="chip">Premiere Pro</span>
+            <a href="https://www.tiktok.com/@meraclipz" target="_blank" rel="noopener" class="ml-auto flex items-center gap-1.5 text-sm text-accent hover:underline"><svg class="icon" aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>@meraclipz</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Proyek 4 -->
+      <article class="project reveal panel flex flex-col overflow-hidden" data-cat="usaha">
+        <button class="group relative block aspect-[16/10] overflow-hidden border-b border-line bg-black" data-lightbox="assets/img/jual-social.jpg" data-caption="Akun Instagram @jual.social">
+          <img src="assets/img/jual-social.jpg" alt="Profil akun @jual.social" loading="lazy" class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]">
+          <span class="absolute right-3 top-3 rounded bg-black/60 p-1.5 text-white opacity-0 transition-opacity group-hover:opacity-100"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15 3h6v6" /><path d="m21 3-7 7" /><path d="m3 21 7-7" /><path d="M9 21H3v-6" /></svg></span>
+        </button>
+        <div class="flex flex-1 flex-col p-6">
+          <p class="font-mono text-xs text-accent">Wirausaha · Instagram</p>
+          <h3 class="mt-2 text-lg font-semibold">Jasa Sosial Media @jual.social</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">
+            Membangun dan mengelola akun jasa penambah follower sampai 9.292 pengikut, termasuk operasional pesanan dan pemasaran jasanya.
+          </p>
+          <div class="mt-auto flex flex-wrap items-center gap-2 pt-5">
+            <span class="chip">Social Media</span><span class="chip">Marketing</span><span class="chip">Operasional</span>
+            <a href="https://www.instagram.com/jual.social" target="_blank" rel="noopener" class="ml-auto flex items-center gap-1.5 text-sm text-accent hover:underline"><svg class="icon" aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>@jual.social</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Proyek 5 -->
+      <article class="project reveal panel flex flex-col overflow-hidden" data-cat="konten">
+        <button class="group relative block aspect-[16/10] overflow-hidden border-b border-line bg-black" data-lightbox="assets/img/obs-config.jpg" data-caption="Konfigurasi stream OBS Studio">
+          <img src="assets/img/obs-config.jpg" alt="Konfigurasi OBS Studio" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]">
+          <span class="absolute right-3 top-3 rounded bg-black/60 p-1.5 text-white opacity-0 transition-opacity group-hover:opacity-100"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M15 3h6v6" /><path d="m21 3-7 7" /><path d="m3 21 7-7" /><path d="M9 21H3v-6" /></svg></span>
+        </button>
+        <div class="flex flex-1 flex-col p-6">
+          <p class="font-mono text-xs text-accent">Konten · Live Streaming</p>
+          <h3 class="mt-2 text-lg font-semibold">Operasional Live Streaming</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">
+            Setting teknis OBS Studio untuk live streaming ke YouTube dan platform lain: konfigurasi bitrate, resolusi, manajemen scene, dan audio routing.
+          </p>
+          <div class="mt-auto flex flex-wrap items-center gap-2 pt-5">
+            <span class="chip">OBS Studio</span><span class="chip">YouTube RTMPS</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Proyek 6 -->
+      <article class="project reveal panel flex flex-col overflow-hidden" data-cat="usaha">
+        <div class="grid aspect-[16/10] place-items-center border-b border-line bg-paper">
+          <div class="text-center">
+            <img src="assets/img/Certificate Tax.jpg" alt="Konfigurasi OBS Studio" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]">
+            <p class="mt-3 font-mono text-xs text-muted">Konsultasi Pajak SPT Tahunan Project Based</p>
+          </div>
+        </div>
+        <div class="flex flex-1 flex-col p-6">
+          <p class="font-mono text-xs text-accent">Konsultasi</p>
+          <h3 class="mt-2 text-lg font-semibold">Pajak & Financial Planner</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">
+            Mengelola Pajak Klien dan pelaporannya ke sistem Coretax Pajak.
+          </p>
+          <div class="mt-auto flex flex-wrap items-center gap-2 pt-5">
+            <span class="chip">Tax</span><span class="chip">Accounting</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERTIFIKASI & PRESTASI ============ -->
+<section id="sertifikasi" class="section">
+  <div class="container">
+    <div class="reveal max-w-2xl">
+      <p class="kicker">06 / Sertifikasi &amp; Prestasi</p>
+      <h2 class="h2">Sertifikasi, pelatihan, dan pencapaian.</h2>
+    </div>
+
+    <div class="mt-12 grid gap-6 lg:grid-cols-[1.2fr_1fr]">
+      <!-- Sertifikat unggulan -->
+      <div class="reveal panel overflow-hidden">
+        <button class="group block w-full overflow-hidden border-b border-line bg-white" data-lightbox="assets/img/cert-digitalskola.jpg" data-caption="Certificate of Completion, Data Science Bootcamp Digital Skola">
+          <img src="assets/img/cert-digitalskola.jpg" alt="Sertifikat Data Science Bootcamp Digital Skola" loading="lazy" class="w-full transition-transform duration-500 group-hover:scale-[1.02]">
+        </button>
+        <div class="p-6">
+          <h3 class="font-semibold">Data Science Bootcamp</h3>
+          <p class="text-sm text-muted">Digital Skola · program intensif 3 bulan · terbit 10 Jul 2026 · predikat Good</p>
+          <p class="mt-2 font-mono text-xs text-muted">ID: 004/BC/PCN/XXX59/VII/2026</p>
+        </div>
+      </div>
+
+      <!-- Daftar sertifikasi -->
+      <div class="reveal panel p-6">
+        <h3 class="flex items-center gap-2 font-semibold"><svg class="icon text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /><path d="m16 9-5.5 5.5L8 12" /></svg>Sertifikasi profesional</h3>
+        <ul class="mt-4 divide-y divide-line text-sm">
+          <li class="flex justify-between gap-4 py-3"><span><span class="text-ink">BNSP Associate Data Scientist</span><br><span class="text-muted">Badan Nasional Sertifikasi Profesi</span></span><span class="font-mono text-xs text-muted">Sep 2026</span></li>
+          <li class="flex justify-between gap-4 py-3"><span><span class="text-ink">Brevet A &amp; B</span><br><span class="text-muted">Tax Academy Indonesia</span></span><span class="font-mono text-xs text-muted">Jul 2026</span></li>
+          <li class="flex justify-between gap-4 py-3"><span><span class="text-ink">Insurance Underwriting Management</span><br><span class="text-muted">LSP Universitas Indonesia</span></span></li>
+          <li class="flex justify-between gap-4 py-3"><span><span class="text-ink">Associate Wealth Planner</span><br><span class="text-muted">FPSB Indonesia</span></span></li>
+          <li class="flex justify-between gap-4 py-3"><span><span class="text-ink">ASEAN Data Analysis with SAP</span><br><span class="text-muted">Sakubi Academy</span></span></li>
+          <li class="flex justify-between gap-4 py-3"><span><span class="text-ink">Fraud Prevention Forensic, E-Document &amp; E-Signature</span><br><span class="text-muted">Mahaka Institute (Grafonomy)</span></span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-6 grid gap-6 md:grid-cols-3">
+      <div class="reveal panel p-6">
+        <h3 class="flex items-center gap-2 font-semibold"><svg class="icon text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" /><path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" /><path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" /><path d="M4 22h16" /><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /><path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" /></svg>Prestasi</h3>
+        <ul class="mt-4 space-y-3 text-sm text-muted">
+          <li><span class="text-ink">Karyawan Terbaik</span>, Policy Service Administration, Allianz Life (Jul 2023)</li>
+          <li><span class="text-ink">Juara 3 Karya Tulis Ilmiah</span>, Institut Pertanian Bogor (IPB)</li>
+          <li><span class="text-ink">Peringkat 10 Kompetisi Catur</span>, Politeknik Negeri Jakarta</li>
+          <li><span class="text-ink">Semifinalis Kompetisi Saham SMA</span>, Universitas Airlangga</li>
+          <li><span class="text-ink">Penghargaan magang</span> predikat sangat memuaskan, Askrindo</li>
+        </ul>
+      </div>
+      <div class="reveal panel p-6">
+        <h3 class="flex items-center gap-2 font-semibold"><svg class="icon text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg>Pelatihan</h3>
+        <ul class="mt-4 space-y-3 text-sm text-muted">
+          <li class="text-ink">Google Data Analytics</li>
+          <li class="text-ink">Google IT Support</li>
+          <li class="text-ink">Statistics Using R</li>
+          <li><span class="text-ink">Data Science Foundation</span>, IYKRA Indonesia</li>
+          <li class="text-ink">Python for Data Professional Beginner</li>
+        </ul>
+      </div>
+      <div class="reveal panel p-6">
+        <h3 class="flex items-center gap-2 font-semibold"><svg class="icon text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762" /></svg>Kegiatan sosial</h3>
+        <ul class="mt-4 space-y-3 text-sm text-muted">
+          <li><span class="text-ink">Eco Enzyme, Allianz Peduli</span> (Apr 2023). Mengajari ibu rumah tangga di Jakarta Selatan membuat eco enzyme.</li>
+          <li><span class="text-ink">Webinar Hari Anak Nasional, Allianz Peduli</span> (Jul 2023). Admin Zoom, menyeleksi pertanyaan peserta dan menyiapkan hadiah.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KONTAK ============ -->
+<section id="kontak" class="section">
+  <div class="container grid gap-12 lg:grid-cols-[1fr_1.3fr]">
+    <div class="reveal">
+      <p class="kicker">07 / Kontak</p>
+      <h2 class="h2">Mari berdiskusi.</h2>
+      <p class="mt-4 max-w-md leading-relaxed text-muted">Terbuka untuk peran Data Analyst, risk, dan analisis operasional. Silakan hubungi lewat form, email, atau WhatsApp.</p>
+      <ul class="mt-8 space-y-4 text-sm">
+        <li><a href="mailto:mortezaali002@gmail.com" class="flex items-center gap-3 hover:text-accent"><span class="panel grid h-9 w-9 place-items-center"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></svg></span>mortezaali002@gmail.com</a></li>
+        <li><a href="https://wa.me/6281211786137" target="_blank" rel="noopener" class="flex items-center gap-3 hover:text-accent"><span class="panel grid h-9 w-9 place-items-center"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg></span>0812-1178-6137</a></li>
+        <li><a href="https://www.linkedin.com/in/ali-morteza" target="_blank" rel="noopener" class="flex items-center gap-3 hover:text-accent"><span class="panel grid h-9 w-9 place-items-center"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m11 6 1.5-1.5a5 5 0 018.415 3.51A5 5 0 0119.5 11.5L18 13" /><path d="m13 18-1.5 1.5a5 5 0 01-8.415-3.51A5 5 0 014.5 12.5L6 11" /><path d="m9 15 6-6" /></svg></span>linkedin.com/in/ali-morteza</a></li>
+        <li><a href="https://github.com/Halu099" target="_blank" rel="noopener" class="flex items-center gap-3 hover:text-accent"><span class="panel grid h-9 w-9 place-items-center"><svg class="icon" aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span>github.com/Halu099</a></li>
+        <li class="flex items-center gap-3 text-muted"><span class="panel grid h-9 w-9 place-items-center"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg></span>Tangerang Selatan, Banten</li>
+      </ul>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="assets/docs/CV-Morteza-Ali-EN.pdf" download class="btn-ghost"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></svg>CV (English)</a>
+        <a href="assets/docs/CV-Morteza-Ali-ID.pdf" download class="btn-ghost"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></svg>CV (Indonesia)</a>
+        <a href="assets/docs/Portofolio-Morteza-Ali.pdf" download class="btn-ghost"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg>Portofolio PDF</a>
+      </div>
+    </div>
+
+    <form id="contactForm" class="reveal panel space-y-4 p-6 md:p-8" novalidate>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label for="f-name" class="mb-1.5 block text-sm">Nama</label>
+          <input id="f-name" name="name" type="text" class="field" autocomplete="name" required minlength="2">
+          <p class="err mt-1 hidden text-xs text-red-500">Nama minimal 2 karakter.</p>
+        </div>
+        <div>
+          <label for="f-email" class="mb-1.5 block text-sm">Email</label>
+          <input id="f-email" name="email" type="email" class="field" autocomplete="email" required>
+          <p class="err mt-1 hidden text-xs text-red-500">Masukkan email yang valid.</p>
+        </div>
+      </div>
+      <div>
+        <label for="f-subject" class="mb-1.5 block text-sm">Subjek</label>
+        <input id="f-subject" name="subject" type="text" class="field" required minlength="3">
+        <p class="err mt-1 hidden text-xs text-red-500">Subjek minimal 3 karakter.</p>
+      </div>
+      <div>
+        <label for="f-message" class="mb-1.5 block text-sm">Pesan</label>
+        <textarea id="f-message" name="message" rows="5" class="field resize-y" required minlength="10"></textarea>
+        <p class="err mt-1 hidden text-xs text-red-500">Pesan minimal 10 karakter.</p>
+      </div>
+      <div class="flex flex-wrap gap-3 pt-2">
+        <button type="submit" value="email" class="btn-primary"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></svg>Kirim via Email</button>
+        <button type="submit" value="wa" class="btn-ghost"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg>Kirim via WhatsApp</button>
+      </div>
+      <p id="formStatus" class="hidden text-sm text-accent" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="border-t border-line">
+  <div class="container flex flex-wrap items-center justify-between gap-4 py-8 font-mono text-xs text-muted">
+    <p>&copy; <span id="year">2026</span> Morteza Ali</p>
+    <a href="#hero" class="flex items-center gap-1.5 hover:text-ink">Kembali ke atas <svg class="icon !h-3.5 !w-3.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m5 12 7-7 7 7" /><path d="M12 19V5" /></svg></a>
+  </div>
+</footer>
+
+<!-- Tombol kembali ke atas -->
+<a id="toTop" href="#hero" class="btn-primary fixed bottom-5 right-5 z-30 !p-3 opacity-0 pointer-events-none transition-opacity" aria-label="Kembali ke atas"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="m5 12 7-7 7 7" /><path d="M12 19V5" /></svg></a>
+
+<!-- Lightbox gambar -->
+<dialog id="lightbox" class="m-auto max-h-[92vh] max-w-[94vw] bg-transparent p-0 outline-none">
+  <figure class="relative">
+    <button id="lbClose" class="absolute right-2 top-2 rounded bg-black/70 p-2 text-white hover:bg-black" aria-label="Tutup"><svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></button>
+    <img id="lbImg" src="" alt="" class="max-h-[82vh] w-auto rounded bg-white">
+    <figcaption id="lbCap" class="mt-3 text-center font-mono text-xs text-white/80"></figcaption>
+  </figure>
+</dialog>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
